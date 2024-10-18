@@ -1,8 +1,8 @@
-https://www.figma.com/design/un2EpB08QpQVBm4VmkcZLc/suddenbump-group-4?node-id=0-1&t=BTYgscZ05CuYQpuV-1 
-https://docs.google.com/spreadsheets/d/1juYXa0qnOTIJ0cq-N4sczrKUyL9U8bWbvWjnrOnmHN0/edit?usp=sharing
-https://docs.google.com/document/d/1F_NbS5PEntoSDKBakXxK2KmUGC0m76JruYNENuWWFiw/edit?usp=sharing
+Figma: https://www.figma.com/design/un2EpB08QpQVBm4VmkcZLc/suddenbump-group-4?node-id=0-1&t=BTYgscZ05CuYQpuV-1 
+Team retrospective: https://docs.google.com/spreadsheets/d/1juYXa0qnOTIJ0cq-N4sczrKUyL9U8bWbvWjnrOnmHN0/edit?usp=sharing
+Stand-up meetings: https://docs.google.com/document/d/1F_NbS5PEntoSDKBakXxK2KmUGC0m76JruYNENuWWFiw/edit?usp=sharing
 
-https://docs.google.com/spreadsheets/d/1-OrEyYTN9yPkiUYdLvIdUig4vDoPeKxcrnnN4_ZxNvo/edit?usp=sharing
+Dan's Individual retrospective: https://docs.google.com/spreadsheets/d/1-OrEyYTN9yPkiUYdLvIdUig4vDoPeKxcrnnN4_ZxNvo/edit?usp=sharing
 
 Sophie's Individual retrospective: https://docs.google.com/spreadsheets/d/10bEjyEjDS0RCYSSuWwrYQrvkwR0zaOijjqxGvMYvVoM/edit?usp=sharing
 
