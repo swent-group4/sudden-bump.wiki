@@ -8,6 +8,8 @@ Sophie's Individual retrospective: https://docs.google.com/spreadsheets/d/10bEjy
 
 Deyan's individual retrospective: [https://docs.google.com/spreadsheets/d/1-UkjQHIAknhuwxKfE-wiqBqUYLrNtyweM8APacXHecw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1-UkjQHIAknhuwxKfE-wiqBqUYLrNtyweM8APacXHecw/edit?usp=sharing)
 
+Alexandre's Individual retrospective [https://docs.google.com/spreadsheets/d/1ASXbACtCaI6QzMoA3sK9jtJ2Q1J3nv2yiEyFglEdrL8/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1ASXbACtCaI6QzMoA3sK9jtJ2Q1J3nv2yiEyFglEdrL8/edit?usp=sharing)
+
 ![Architecture_diagram_SuddenBump](https://github.com/user-attachments/assets/3f0a0781-cca5-405e-9e64-ad17d8c4bfe7)
 ![SuddenBump_project_plan](https://github.com/user-attachments/assets/049909f3-267d-4a57-bbf1-fe913a4760c3)
 
