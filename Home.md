@@ -14,6 +14,8 @@ Alexandre's Individual retrospective [https://docs.google.com/spreadsheets/d/1AS
 
 Ilyas's Individual retrospective [[https://docs.google.com/spreadsheets/d/1jeWb0v_c_j76awa7HrvBZnMslF3xMylgPHZQjhUlk7Q/edit?gid=124972823#gid=124972823]](https://docs.google.com/spreadsheets/d/1jeWb0v_c_j76awa7HrvBZnMslF3xMylgPHZQjhUlk7Q/edit?usp=sharing)
 
+Noe's Individual retrospective: [[https://docs.google.com/spreadsheets/d/13O6tSaJtC-Er30bfXMsm3k0IOoDgNKM9gbI_jWr-eHg/edit?usp=sharing]](https://docs.google.com/spreadsheets/d/13O6tSaJtC-Er30bfXMsm3k0IOoDgNKM9gbI_jWr-eHg/edit?usp=sharing)
+
 ![Architecture_diagram_SuddenBump](https://github.com/user-attachments/assets/3f0a0781-cca5-405e-9e64-ad17d8c4bfe7)
 ![SuddenBump_project_plan](https://github.com/user-attachments/assets/049909f3-267d-4a57-bbf1-fe913a4760c3)
 
