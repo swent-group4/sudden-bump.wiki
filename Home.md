@@ -1,7 +1,11 @@
 Figma: https://www.figma.com/design/un2EpB08QpQVBm4VmkcZLc/suddenbump-group-4?node-id=0-1&t=BTYgscZ05CuYQpuV-1 
+
 Stand-up meetings: https://docs.google.com/document/d/1F_NbS5PEntoSDKBakXxK2KmUGC0m76JruYNENuWWFiw/edit?usp=sharing
+
 Sprint Team Retrospective: https://docs.google.com/spreadsheets/d/1VO-kE643o1hK81cD77h6-J4GRru8OkrflqoehrMkQcY/edit?usp=sharing
+
 3rd Sprint Stand Up Meeting: https://docs.google.com/spreadsheets/d/1cQUr_zel6C7EuuRp2GyA0Fvvxhh5km440LN4Np6aIRQ/edit?usp=sharing
+
 4th Sprint Stand Up Meeting: https://docs.google.com/spreadsheets/d/1G1V99B_Yk2e5ba12YGR9JVTCCsInLVPmmGSQNXWx-Fk/
 
 Dan's Individual retrospective (Sprints 1,2): https://docs.google.com/spreadsheets/d/1-OrEyYTN9yPkiUYdLvIdUig4vDoPeKxcrnnN4_ZxNvo/edit?usp=sharing
