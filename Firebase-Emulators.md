@@ -18,7 +18,8 @@ You'll find their binary [here](https://firebase.tools/bin/win/instant/latest). 
 
 ### Linux/macOS
 Run the following line in bash:
-`curl -sL https://firebase.tools | bash`
+`curl -sL https://firebase.tools | bash`.
+
 This will automagically detect your OS, download and enable the `firebase` command globally.
 
 ## Setup
