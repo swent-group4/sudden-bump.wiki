@@ -4,9 +4,7 @@ Sprint Team Retrospective: https://docs.google.com/spreadsheets/d/1VO-kE643o1hK8
 
 Sprint Stand Up Meetings: https://docs.google.com/spreadsheets/d/1G1V99B_Yk2e5ba12YGR9JVTCCsInLVPmmGSQNXWx-Fk/
 
-Dan's Individual retrospective (Sprints 1,2): https://docs.google.com/spreadsheets/d/1-OrEyYTN9yPkiUYdLvIdUig4vDoPeKxcrnnN4_ZxNvo/edit?usp=sharing
-Dan's Individual Retrospective (Sprints 3,4,5): https://docs.google.com/spreadsheets/d/1NBC6wFRucftwogBQP3CWetTmxVgw_BHlah0cEmbx6v0/edit?usp=sharing
-
+Dan's Individual Retrospectives: https://docs.google.com/spreadsheets/d/1NBC6wFRucftwogBQP3CWetTmxVgw_BHlah0cEmbx6v0/edit?usp=sharing
 
 Sophie's Individual retrospective: https://docs.google.com/spreadsheets/d/10bEjyEjDS0RCYSSuWwrYQrvkwR0zaOijjqxGvMYvVoM/edit?usp=sharing
 
