@@ -16,5 +16,5 @@ Ilyas's Individual retrospective [[https://docs.google.com/spreadsheets/d/1jeWb0
 
 Noe's Individual retrospective: [[https://docs.google.com/spreadsheets/d/13O6tSaJtC-Er30bfXMsm3k0IOoDgNKM9gbI_jWr-eHg/edit?usp=sharing]](https://docs.google.com/spreadsheets/d/13O6tSaJtC-Er30bfXMsm3k0IOoDgNKM9gbI_jWr-eHg/edit?usp=sharing)
 
-Transition Diagram: 
+Architecture Diagram: 
 ![Transition_Diagram](https://github.com/user-attachments/assets/954c8c35-e243-4db7-a133-7ae95f189bbf)
