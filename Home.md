@@ -4,7 +4,7 @@ Sprint Team Retrospective: https://docs.google.com/spreadsheets/d/1VO-kE643o1hK8
 
 Sprint Stand Up Meetings: https://docs.google.com/spreadsheets/d/1G1V99B_Yk2e5ba12YGR9JVTCCsInLVPmmGSQNXWx-Fk/
 
-Dan's Individual Retrospectives: https://docs.google.com/spreadsheets/d/1NBC6wFRucftwogBQP3CWetTmxVgw_BHlah0cEmbx6v0/edit?usp=sharing
+Dan's Individual retrospective: https://docs.google.com/spreadsheets/d/1NBC6wFRucftwogBQP3CWetTmxVgw_BHlah0cEmbx6v0/edit?usp=sharing
 
 Sophie's Individual retrospective: https://docs.google.com/spreadsheets/d/10bEjyEjDS0RCYSSuWwrYQrvkwR0zaOijjqxGvMYvVoM/edit?usp=sharing
 
@@ -16,4 +16,5 @@ Ilyas's Individual retrospective [[https://docs.google.com/spreadsheets/d/1jeWb0
 
 Noe's Individual retrospective: [[https://docs.google.com/spreadsheets/d/13O6tSaJtC-Er30bfXMsm3k0IOoDgNKM9gbI_jWr-eHg/edit?usp=sharing]](https://docs.google.com/spreadsheets/d/13O6tSaJtC-Er30bfXMsm3k0IOoDgNKM9gbI_jWr-eHg/edit?usp=sharing)
 
-Transition Diagram: ![Architecture_diagram_SuddenBump](https://github.com/user-attachments/assets/3f0a0781-cca5-405e-9e64-ad17d8c4bfe7)
+Transition Diagram: 
+![Transition_Diagram](https://github.com/user-attachments/assets/954c8c35-e243-4db7-a133-7ae95f189bbf)
