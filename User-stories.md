@@ -7,9 +7,8 @@
 
 # Epic 2: Meet Your Friends
 * As a user, I want to be able to schedule meetings with my friends directly through the app.
-* As a user, I want to be able to see a recap of all the meetings I have scheduled with friends.
 * As a user, I want to manage meetings by editing their properties and/or deleting them.
-* As a user, I want the app to suggest a meeting place equidistant from both me and my friend so that it's convenient for us to meet.
+* As a user, I want to see my meetings on the map at their location place.
 
 # Epic 3: Communicate With Your Friends
 * As a user, I want to chat with friends within the app so that I can communicate before deciding to meet up.
