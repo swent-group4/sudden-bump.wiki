@@ -8,6 +8,8 @@ Dan's Individual retrospective: https://docs.google.com/spreadsheets/d/1NBC6wFRu
 
 Sophie's Individual retrospective: https://docs.google.com/spreadsheets/d/10bEjyEjDS0RCYSSuWwrYQrvkwR0zaOijjqxGvMYvVoM/edit?usp=sharing
 
+Dalia's Individual retrospective: https://docs.google.com/spreadsheets/d/13fvM1G278q1ZmbyvUVpNNtbEFHq2lP41OWatPIayjto/edit?usp=sharing
+
 Deyan's individual retrospective: [https://docs.google.com/spreadsheets/d/1-UkjQHIAknhuwxKfE-wiqBqUYLrNtyweM8APacXHecw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1-UkjQHIAknhuwxKfE-wiqBqUYLrNtyweM8APacXHecw/edit?usp=sharing)
 
 Alexandre's Individual retrospective [https://docs.google.com/spreadsheets/d/1ASXbACtCaI6QzMoA3sK9jtJ2Q1J3nv2yiEyFglEdrL8/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1ASXbACtCaI6QzMoA3sK9jtJ2Q1J3nv2yiEyFglEdrL8/edit?usp=sharing)
